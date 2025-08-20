@@ -1,0 +1,57 @@
+name: Functional Tests Pipeline
+
+on:
+  push:
+    branches:
+      - framework/1.0.0
+
+env:
+  TAG_NAME: 'Prueba'
+
+jobs:
+  test:
+    runs-on: windows-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Set up Python 3.12
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+
+    - name: Run behave tests
+      run: |
+        behave --tags=@${{ env.TAG_NAME }}
+      continue-on-error: true
+
+    - name: Upload test reports
+      uses: actions/upload-artifact@v4
+      with:
+        name: scb-report
+        path: src/test/reports
+
+    - name: Find Report Folder
+      id: find_report
+      shell: pwsh
+      run: |
+        $reportFolder = Get-ChildItem src/test/reports -Directory | Where-Object { $_.Name -match '^report-' } | Select-Object -ExpandProperty Name
+        echo "reportFolderName=$reportFolder" >> $GITHUB_ENV
+
+    - name: Upload HTML Report
+      uses: actions/upload-artifact@v4
+      with:
+        name: html-report
+        path: src/test/reports/${{ env.reportFolderName }}/overview-features.html
+
+    - name: Publish JUnit Test Results
+      uses: mikepenz/action-junit-report@v4
+      with:
+        report_paths: 'output.xml'
+        fail_on_failure: false

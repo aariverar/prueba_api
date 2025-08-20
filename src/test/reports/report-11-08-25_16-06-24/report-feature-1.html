@@ -1,0 +1,2039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title id="title-report">SCB Report</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <link rel="icon" href="icon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark text-light bg-dark fixed-top" id="navigation">
+        <div class="container-fluid">
+            <p class="navbar-text navbar-left text-center">Reporte de Automatización - SCB</p>
+            <div id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a id ="navbar-features-link" class="nav-link text-link-navbar" href="overview-features.html">Features</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container content-page">
+        <div class="element">
+            <div class="d-flex flex-row justify-content-around title-and-logo">
+                <div id="logo-mibanco">
+                    <img src="logo_mibanco.png" alt="Logo" height="90">
+                </div>
+                <div id="table-project" class="table-container">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Equipo</th>
+                                <th scope="col">Fecha del reporte</th>                       
+                            </tr>
+                        </thead>
+                        <tbody class="table-group-divider">
+                            <tr>
+                                <td>Automatización SCB</td>
+                                <td>11 Aug 2025, 16:06</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="element">
+            <div id="feature-report">
+                <div>
+                    <h2>Automatizacion de Servicios</h2>
+                </div>
+                <div class="statistics-feature-box justify-content-center d-flex flex-row justify-content-around align-items-center table-and-chart">
+                    <div id="table-report-status" class="col align-items-center">
+                        <table class = "table table-bordered align-items-center text-center">
+                            <thead>
+                                <tr>
+                                    <th scope="col" colspan="4">Scenarios</th>
+                                    <th scope="col" colspan="4">Steps</th>                       
+                                </tr>
+                            </thead>  
+                            <tbody>
+                                <tr>
+                                    <td class="text-dark fw-bold bg-passed">Passed</td>
+                                    <td class="text-dark fw-bold bg-failed">Failed</td>
+                                    <td class="text-dark fw-bold bg-skipped">Skipped</td>
+                                    <td>Total</td>
+                                    <td class="text-dark fw-bold bg-passed">Passed</td>
+                                    <td class="text-dark fw-bold bg-failed">Failed</td>
+                                    <td class="text-dark fw-bold bg-skipped">Skipped</td>
+                                    <td>Total</td>
+                                </tr>
+                                <tr>
+                                    <td>10</td>
+                                    <td>0</td>
+                                    <td>0</td>
+                                    <td>10</td>
+                                    <td>60</td>
+                                    <td>0</td>
+                                    <td>0</td>
+                                    <td>60</td>
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div id="carouselExampleIndicators" class="carousel slide chart-canvas-style carousel-dark justify-content-center d-flex flex-row align-items-center" data-bs-ride="carousel">
+                        <ol class="carousel-indicators">
+                            <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></li>
+                            <li data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></li>
+                        </ol>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active" data-bs-interval="2000">
+                                <canvas class="chart-scenarios"
+                                    data-passed="10"
+                                    data-failed="0"
+                                    data-skipped="0"
+                                    data-feature-name="Automatizacion de Servicios">
+                                </canvas>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="2000">
+                                <canvas class="chart-steps"
+                                    data-passed="60"
+                                    data-failed="0"
+                                    data-skipped="0"
+                                    data-feature-name="Automatizacion de Servicios">
+                                </canvas>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+                
+                    
+                    <div class="card">
+                        <div id="scenario-box-0-1"data-bs-toggle="collapse" class="collapsable-control card-body d-flex flex-row justify-content-between collapsed bg-passed scenario-card" data-bs-target="#element-0-1" aria-expanded="false" aria-controls="element-01">
+                            <div>
+                                <span id="scenario-subtitle-text-0-1" class="keyword indention">Scenario</span>
+                                <span id="scenario-name-text-0-1" class="name">CP001-Validar End Point 200</span>
+                                <i id="scenario-row-icon-0-1" class="fa fa-chevron-right fa-fw"></i>
+                            </div>                        
+                            <div>
+                                <span id = "scenario-status-text-0-1" class="lead-duration duration keyword indention">passed</span>
+                            </div>      
+                        </div>
+                        <div id="element-0-1" class=" collapsable-details collapse" aria-expanded="true">
+                            <div class="steps inner-level">
+                                <div data-bs-toggle="collapse" class="steps-box bg-passed collapsed collapsable-control" data-bs-target="#steps-0-1" aria-expanded="false">
+                                    <div class="steps-box">
+                                        <span id="step-subtitle-text-0-1" class="keyword indention">Steps</span>
+                                        <i id="step-row-icon-0-1" class="fa fa-chevron-right fa-fw"></i>
+                                    </div>
+                                </div>
+                                <div id="steps-0-1" class="inner-level collapsable-details collapse" aria-expanded="false">
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-1-1" class="step-name-Given bg-passed step-box">
+                                            <span id="step-keyword-text-0-1-1" class="keyword indention">Given</span>
+                                            <span id="step-name-text-0-1-1" class="name">se extrae los datos del servicio del excel "1"</span>
+                                            <span id="step-duration-text-0-1-1" class="lead-duration duration">0.10555076599121094</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-1-1" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-1-1">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-1-1" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-1-1" class="card-body step-message">Se extrae: 
+Endpoint: http://127.0.0.1:5000</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-1-2" class="step-name-When bg-passed step-box">
+                                            <span id="step-keyword-text-0-1-2" class="keyword indention">When</span>
+                                            <span id="step-name-text-0-1-2" class="name">cuando envio una peticion al servicio "1"</span>
+                                            <span id="step-duration-text-0-1-2" class="lead-duration duration">0.0925145149230957</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-1-2" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-1-2">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-1-2" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-1-2" class="card-body step-message">
+<strong>REQUEST:</strong>
+GET http://127.0.0.1:5000/
+Request Headers: {}
+
+
+<strong>RESPONSE:</strong>
+GET - Code: 200 OK
+Headers: {
+    "Server": "Werkzeug/3.1.3 Python/3.12.3",
+    "Date": "Mon, 11 Aug 2025 21:06:18 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "236",
+    "Access-Control-Allow-Origin": "*",
+    "Connection": "close"
+}
+Elapsed Time: 0:00:00.026420
+{
+    "endpoints": {
+        "auth": "/api/auth",
+        "productos": "/api/productos",
+        "usuarios": "/api/usuarios"
+    },
+    "mensaje": "Bienvenido a la API de Abraham Rivera",
+    "timestamp": "2025-08-11T16:06:18.620779",
+    "version": "1.0"
+}
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-1-3" class="step-name-Then bg-passed step-box">
+                                            <span id="step-keyword-text-0-1-3" class="keyword indention">Then</span>
+                                            <span id="step-name-text-0-1-3" class="name">se valida el status code obtenido con el status code esperado "1"</span>
+                                            <span id="step-duration-text-0-1-3" class="lead-duration duration">0.021844148635864258</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-1-3" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-1-3">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-1-3" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-1-3" class="card-body step-message">[LOG] Se valida el status Code
+Expected Status Code: 200
+Actual Status Code: 200
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-1-4" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-1-4" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-1-4" class="name">se valida la estructura del response obtenido con el response esperado "1"</span>
+                                            <span id="step-duration-text-0-1-4" class="lead-duration duration">0.00045013427734375</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-1-4" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-1-4">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-1-4" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-1-4" class="card-body step-message">-</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-1-5" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-1-5" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-1-5" class="name">se valida el response obtenido con el response esperado "1"</span>
+                                            <span id="step-duration-text-0-1-5" class="lead-duration duration">0.002004384994506836</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-1-5" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-1-5">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-1-5" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-1-5" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-1-6" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-1-6" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-1-6" class="name">se valida los headers del response obtenido con los headers esperados "1"</span>
+                                            <span id="step-duration-text-0-1-6" class="lead-duration duration">0.0</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-1-6" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-1-6">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-1-6" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-1-6" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    
+                    <div class="card">
+                        <div id="scenario-box-0-2"data-bs-toggle="collapse" class="collapsable-control card-body d-flex flex-row justify-content-between collapsed bg-passed scenario-card" data-bs-target="#element-0-2" aria-expanded="false" aria-controls="element-02">
+                            <div>
+                                <span id="scenario-subtitle-text-0-2" class="keyword indention">Scenario</span>
+                                <span id="scenario-name-text-0-2" class="name">CP002-Validar Response Correcto</span>
+                                <i id="scenario-row-icon-0-2" class="fa fa-chevron-right fa-fw"></i>
+                            </div>                        
+                            <div>
+                                <span id = "scenario-status-text-0-2" class="lead-duration duration keyword indention">passed</span>
+                            </div>      
+                        </div>
+                        <div id="element-0-2" class=" collapsable-details collapse" aria-expanded="true">
+                            <div class="steps inner-level">
+                                <div data-bs-toggle="collapse" class="steps-box bg-passed collapsed collapsable-control" data-bs-target="#steps-0-2" aria-expanded="false">
+                                    <div class="steps-box">
+                                        <span id="step-subtitle-text-0-2" class="keyword indention">Steps</span>
+                                        <i id="step-row-icon-0-2" class="fa fa-chevron-right fa-fw"></i>
+                                    </div>
+                                </div>
+                                <div id="steps-0-2" class="inner-level collapsable-details collapse" aria-expanded="false">
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-2-1" class="step-name-Given bg-passed step-box">
+                                            <span id="step-keyword-text-0-2-1" class="keyword indention">Given</span>
+                                            <span id="step-name-text-0-2-1" class="name">se extrae los datos del servicio del excel "2"</span>
+                                            <span id="step-duration-text-0-2-1" class="lead-duration duration">0.12308788299560547</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-2-1" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-2-1">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-2-1" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-2-1" class="card-body step-message">Se extrae: 
+Endpoint: http://127.0.0.1:5000</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-2-2" class="step-name-When bg-passed step-box">
+                                            <span id="step-keyword-text-0-2-2" class="keyword indention">When</span>
+                                            <span id="step-name-text-0-2-2" class="name">cuando envio una peticion al servicio "2"</span>
+                                            <span id="step-duration-text-0-2-2" class="lead-duration duration">0.07451105117797852</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-2-2" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-2-2">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-2-2" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-2-2" class="card-body step-message">
+<strong>REQUEST:</strong>
+GET http://127.0.0.1:5000/
+Request Headers: {}
+
+
+<strong>RESPONSE:</strong>
+GET - Code: 200 OK
+Headers: {
+    "Server": "Werkzeug/3.1.3 Python/3.12.3",
+    "Date": "Mon, 11 Aug 2025 21:06:18 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "236",
+    "Access-Control-Allow-Origin": "*",
+    "Connection": "close"
+}
+Elapsed Time: 0:00:00.005077
+{
+    "endpoints": {
+        "auth": "/api/auth",
+        "productos": "/api/productos",
+        "usuarios": "/api/usuarios"
+    },
+    "mensaje": "Bienvenido a la API de Abraham Rivera",
+    "timestamp": "2025-08-11T16:06:18.877810",
+    "version": "1.0"
+}
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-2-3" class="step-name-Then bg-passed step-box">
+                                            <span id="step-keyword-text-0-2-3" class="keyword indention">Then</span>
+                                            <span id="step-name-text-0-2-3" class="name">se valida el status code obtenido con el status code esperado "2"</span>
+                                            <span id="step-duration-text-0-2-3" class="lead-duration duration">0.017989635467529297</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-2-3" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-2-3">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-2-3" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-2-3" class="card-body step-message">[LOG] Se valida el status Code
+Expected Status Code: 200
+Actual Status Code: 200
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-2-4" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-2-4" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-2-4" class="name">se valida la estructura del response obtenido con el response esperado "2"</span>
+                                            <span id="step-duration-text-0-2-4" class="lead-duration duration">0.004442930221557617</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-2-4" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-2-4">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-2-4" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-2-4" class="card-body step-message">-</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-2-5" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-2-5" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-2-5" class="name">se valida el response obtenido con el response esperado "2"</span>
+                                            <span id="step-duration-text-0-2-5" class="lead-duration duration">0.0456693172454834</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-2-5" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-2-5">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-2-5" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-2-5" class="card-body step-message">
+[LOG] Se valida el contenido del response
+
+<strong>Actual Content:</strong> {
+    "endpoints": {
+        "auth": "/api/auth",
+        "productos": "/api/productos",
+        "usuarios": "/api/usuarios"
+    },
+    "mensaje": "Bienvenido a la API de Abraham Rivera",
+    "timestamp": "2025-08-11T16:06:18.877810",
+    "version": "1.0"
+}
+
+
+Expected Content 1: "timestamp"
+<strong>PASSED</strong>
+
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-2-6" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-2-6" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-2-6" class="name">se valida los headers del response obtenido con los headers esperados "2"</span>
+                                            <span id="step-duration-text-0-2-6" class="lead-duration duration">0.0</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-2-6" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-2-6">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-2-6" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-2-6" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    
+                    <div class="card">
+                        <div id="scenario-box-0-3"data-bs-toggle="collapse" class="collapsable-control card-body d-flex flex-row justify-content-between collapsed bg-passed scenario-card" data-bs-target="#element-0-3" aria-expanded="false" aria-controls="element-03">
+                            <div>
+                                <span id="scenario-subtitle-text-0-3" class="keyword indention">Scenario</span>
+                                <span id="scenario-name-text-0-3" class="name">CP003-Validar Auth</span>
+                                <i id="scenario-row-icon-0-3" class="fa fa-chevron-right fa-fw"></i>
+                            </div>                        
+                            <div>
+                                <span id = "scenario-status-text-0-3" class="lead-duration duration keyword indention">passed</span>
+                            </div>      
+                        </div>
+                        <div id="element-0-3" class=" collapsable-details collapse" aria-expanded="true">
+                            <div class="steps inner-level">
+                                <div data-bs-toggle="collapse" class="steps-box bg-passed collapsed collapsable-control" data-bs-target="#steps-0-3" aria-expanded="false">
+                                    <div class="steps-box">
+                                        <span id="step-subtitle-text-0-3" class="keyword indention">Steps</span>
+                                        <i id="step-row-icon-0-3" class="fa fa-chevron-right fa-fw"></i>
+                                    </div>
+                                </div>
+                                <div id="steps-0-3" class="inner-level collapsable-details collapse" aria-expanded="false">
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-3-1" class="step-name-Given bg-passed step-box">
+                                            <span id="step-keyword-text-0-3-1" class="keyword indention">Given</span>
+                                            <span id="step-name-text-0-3-1" class="name">se extrae los datos del servicio del excel "3"</span>
+                                            <span id="step-duration-text-0-3-1" class="lead-duration duration">0.1423051357269287</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-3-1" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-3-1">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-3-1" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-3-1" class="card-body step-message">Se extrae: 
+Endpoint: http://127.0.0.1:5000</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-3-2" class="step-name-When bg-passed step-box">
+                                            <span id="step-keyword-text-0-3-2" class="keyword indention">When</span>
+                                            <span id="step-name-text-0-3-2" class="name">cuando envio una peticion al servicio "3"</span>
+                                            <span id="step-duration-text-0-3-2" class="lead-duration duration">0.07003641128540039</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-3-2" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-3-2">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-3-2" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-3-2" class="card-body step-message">
+<strong>REQUEST:</strong>
+GET http://127.0.0.1:5000/
+Request Headers: {}
+
+
+<strong>RESPONSE:</strong>
+GET - Code: 200 OK
+Headers: {
+    "Server": "Werkzeug/3.1.3 Python/3.12.3",
+    "Date": "Mon, 11 Aug 2025 21:06:19 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "236",
+    "Access-Control-Allow-Origin": "*",
+    "Connection": "close"
+}
+Elapsed Time: 0:00:00.004787
+{
+    "endpoints": {
+        "auth": "/api/auth",
+        "productos": "/api/productos",
+        "usuarios": "/api/usuarios"
+    },
+    "mensaje": "Bienvenido a la API de Abraham Rivera",
+    "timestamp": "2025-08-11T16:06:19.194327",
+    "version": "1.0"
+}
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-3-3" class="step-name-Then bg-passed step-box">
+                                            <span id="step-keyword-text-0-3-3" class="keyword indention">Then</span>
+                                            <span id="step-name-text-0-3-3" class="name">se valida el status code obtenido con el status code esperado "3"</span>
+                                            <span id="step-duration-text-0-3-3" class="lead-duration duration">0.015469551086425781</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-3-3" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-3-3">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-3-3" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-3-3" class="card-body step-message">[LOG] Se valida el status Code
+Expected Status Code: 200
+Actual Status Code: 200
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-3-4" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-3-4" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-3-4" class="name">se valida la estructura del response obtenido con el response esperado "3"</span>
+                                            <span id="step-duration-text-0-3-4" class="lead-duration duration">0.0</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-3-4" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-3-4">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-3-4" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-3-4" class="card-body step-message">-</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-3-5" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-3-5" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-3-5" class="name">se valida el response obtenido con el response esperado "3"</span>
+                                            <span id="step-duration-text-0-3-5" class="lead-duration duration">0.05068373680114746</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-3-5" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-3-5">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-3-5" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-3-5" class="card-body step-message">
+[LOG] Se valida el contenido del response
+
+<strong>Actual Content:</strong> {
+    "endpoints": {
+        "auth": "/api/auth",
+        "productos": "/api/productos",
+        "usuarios": "/api/usuarios"
+    },
+    "mensaje": "Bienvenido a la API de Abraham Rivera",
+    "timestamp": "2025-08-11T16:06:19.194327",
+    "version": "1.0"
+}
+
+
+Expected Content 1: "auth": "/api/auth"
+<strong>PASSED</strong>
+
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-3-6" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-3-6" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-3-6" class="name">se valida los headers del response obtenido con los headers esperados "3"</span>
+                                            <span id="step-duration-text-0-3-6" class="lead-duration duration">0.004334211349487305</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-3-6" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-3-6">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-3-6" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-3-6" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    
+                    <div class="card">
+                        <div id="scenario-box-0-4"data-bs-toggle="collapse" class="collapsable-control card-body d-flex flex-row justify-content-between collapsed bg-passed scenario-card" data-bs-target="#element-0-4" aria-expanded="false" aria-controls="element-04">
+                            <div>
+                                <span id="scenario-subtitle-text-0-4" class="keyword indention">Scenario</span>
+                                <span id="scenario-name-text-0-4" class="name">CP004-Validar Productos</span>
+                                <i id="scenario-row-icon-0-4" class="fa fa-chevron-right fa-fw"></i>
+                            </div>                        
+                            <div>
+                                <span id = "scenario-status-text-0-4" class="lead-duration duration keyword indention">passed</span>
+                            </div>      
+                        </div>
+                        <div id="element-0-4" class=" collapsable-details collapse" aria-expanded="true">
+                            <div class="steps inner-level">
+                                <div data-bs-toggle="collapse" class="steps-box bg-passed collapsed collapsable-control" data-bs-target="#steps-0-4" aria-expanded="false">
+                                    <div class="steps-box">
+                                        <span id="step-subtitle-text-0-4" class="keyword indention">Steps</span>
+                                        <i id="step-row-icon-0-4" class="fa fa-chevron-right fa-fw"></i>
+                                    </div>
+                                </div>
+                                <div id="steps-0-4" class="inner-level collapsable-details collapse" aria-expanded="false">
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-4-1" class="step-name-Given bg-passed step-box">
+                                            <span id="step-keyword-text-0-4-1" class="keyword indention">Given</span>
+                                            <span id="step-name-text-0-4-1" class="name">se extrae los datos del servicio del excel "4"</span>
+                                            <span id="step-duration-text-0-4-1" class="lead-duration duration">0.11170554161071777</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-4-1" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-4-1">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-4-1" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-4-1" class="card-body step-message">Se extrae: 
+Endpoint: http://127.0.0.1:5000</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-4-2" class="step-name-When bg-passed step-box">
+                                            <span id="step-keyword-text-0-4-2" class="keyword indention">When</span>
+                                            <span id="step-name-text-0-4-2" class="name">cuando envio una peticion al servicio "4"</span>
+                                            <span id="step-duration-text-0-4-2" class="lead-duration duration">0.08469867706298828</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-4-2" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-4-2">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-4-2" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-4-2" class="card-body step-message">
+<strong>REQUEST:</strong>
+GET http://127.0.0.1:5000/
+Request Headers: {}
+
+
+<strong>RESPONSE:</strong>
+GET - Code: 200 OK
+Headers: {
+    "Server": "Werkzeug/3.1.3 Python/3.12.3",
+    "Date": "Mon, 11 Aug 2025 21:06:19 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "236",
+    "Access-Control-Allow-Origin": "*",
+    "Connection": "close"
+}
+Elapsed Time: 0:00:00.005529
+{
+    "endpoints": {
+        "auth": "/api/auth",
+        "productos": "/api/productos",
+        "usuarios": "/api/usuarios"
+    },
+    "mensaje": "Bienvenido a la API de Abraham Rivera",
+    "timestamp": "2025-08-11T16:06:19.463371",
+    "version": "1.0"
+}
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-4-3" class="step-name-Then bg-passed step-box">
+                                            <span id="step-keyword-text-0-4-3" class="keyword indention">Then</span>
+                                            <span id="step-name-text-0-4-3" class="name">se valida el status code obtenido con el status code esperado "4"</span>
+                                            <span id="step-duration-text-0-4-3" class="lead-duration duration">0.014215469360351562</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-4-3" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-4-3">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-4-3" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-4-3" class="card-body step-message">[LOG] Se valida el status Code
+Expected Status Code: 200
+Actual Status Code: 200
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-4-4" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-4-4" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-4-4" class="name">se valida la estructura del response obtenido con el response esperado "4"</span>
+                                            <span id="step-duration-text-0-4-4" class="lead-duration duration">0.0010051727294921875</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-4-4" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-4-4">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-4-4" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-4-4" class="card-body step-message">-</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-4-5" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-4-5" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-4-5" class="name">se valida el response obtenido con el response esperado "4"</span>
+                                            <span id="step-duration-text-0-4-5" class="lead-duration duration">0.04914045333862305</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-4-5" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-4-5">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-4-5" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-4-5" class="card-body step-message">
+[LOG] Se valida el contenido del response
+
+<strong>Actual Content:</strong> {
+    "endpoints": {
+        "auth": "/api/auth",
+        "productos": "/api/productos",
+        "usuarios": "/api/usuarios"
+    },
+    "mensaje": "Bienvenido a la API de Abraham Rivera",
+    "timestamp": "2025-08-11T16:06:19.463371",
+    "version": "1.0"
+}
+
+
+Expected Content 1: "productos": "/api/productos"
+<strong>PASSED</strong>
+
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-4-6" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-4-6" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-4-6" class="name">se valida los headers del response obtenido con los headers esperados "4"</span>
+                                            <span id="step-duration-text-0-4-6" class="lead-duration duration">0.0030059814453125</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-4-6" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-4-6">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-4-6" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-4-6" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    
+                    <div class="card">
+                        <div id="scenario-box-0-5"data-bs-toggle="collapse" class="collapsable-control card-body d-flex flex-row justify-content-between collapsed bg-passed scenario-card" data-bs-target="#element-0-5" aria-expanded="false" aria-controls="element-05">
+                            <div>
+                                <span id="scenario-subtitle-text-0-5" class="keyword indention">Scenario</span>
+                                <span id="scenario-name-text-0-5" class="name">CP005-Validar Usuarios</span>
+                                <i id="scenario-row-icon-0-5" class="fa fa-chevron-right fa-fw"></i>
+                            </div>                        
+                            <div>
+                                <span id = "scenario-status-text-0-5" class="lead-duration duration keyword indention">passed</span>
+                            </div>      
+                        </div>
+                        <div id="element-0-5" class=" collapsable-details collapse" aria-expanded="true">
+                            <div class="steps inner-level">
+                                <div data-bs-toggle="collapse" class="steps-box bg-passed collapsed collapsable-control" data-bs-target="#steps-0-5" aria-expanded="false">
+                                    <div class="steps-box">
+                                        <span id="step-subtitle-text-0-5" class="keyword indention">Steps</span>
+                                        <i id="step-row-icon-0-5" class="fa fa-chevron-right fa-fw"></i>
+                                    </div>
+                                </div>
+                                <div id="steps-0-5" class="inner-level collapsable-details collapse" aria-expanded="false">
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-5-1" class="step-name-Given bg-passed step-box">
+                                            <span id="step-keyword-text-0-5-1" class="keyword indention">Given</span>
+                                            <span id="step-name-text-0-5-1" class="name">se extrae los datos del servicio del excel "5"</span>
+                                            <span id="step-duration-text-0-5-1" class="lead-duration duration">0.1329805850982666</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-5-1" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-5-1">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-5-1" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-5-1" class="card-body step-message">Se extrae: 
+Endpoint: http://127.0.0.1:5000</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-5-2" class="step-name-When bg-passed step-box">
+                                            <span id="step-keyword-text-0-5-2" class="keyword indention">When</span>
+                                            <span id="step-name-text-0-5-2" class="name">cuando envio una peticion al servicio "5"</span>
+                                            <span id="step-duration-text-0-5-2" class="lead-duration duration">0.08670449256896973</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-5-2" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-5-2">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-5-2" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-5-2" class="card-body step-message">
+<strong>REQUEST:</strong>
+GET http://127.0.0.1:5000/
+Request Headers: {}
+
+
+<strong>RESPONSE:</strong>
+GET - Code: 200 OK
+Headers: {
+    "Server": "Werkzeug/3.1.3 Python/3.12.3",
+    "Date": "Mon, 11 Aug 2025 21:06:19 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "236",
+    "Access-Control-Allow-Origin": "*",
+    "Connection": "close"
+}
+Elapsed Time: 0:00:00.003925
+{
+    "endpoints": {
+        "auth": "/api/auth",
+        "productos": "/api/productos",
+        "usuarios": "/api/usuarios"
+    },
+    "mensaje": "Bienvenido a la API de Abraham Rivera",
+    "timestamp": "2025-08-11T16:06:19.766493",
+    "version": "1.0"
+}
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-5-3" class="step-name-Then bg-passed step-box">
+                                            <span id="step-keyword-text-0-5-3" class="keyword indention">Then</span>
+                                            <span id="step-name-text-0-5-3" class="name">se valida el status code obtenido con el status code esperado "5"</span>
+                                            <span id="step-duration-text-0-5-3" class="lead-duration duration">0.01575493812561035</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-5-3" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-5-3">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-5-3" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-5-3" class="card-body step-message">[LOG] Se valida el status Code
+Expected Status Code: 200
+Actual Status Code: 200
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-5-4" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-5-4" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-5-4" class="name">se valida la estructura del response obtenido con el response esperado "5"</span>
+                                            <span id="step-duration-text-0-5-4" class="lead-duration duration">0.0010080337524414062</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-5-4" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-5-4">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-5-4" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-5-4" class="card-body step-message">-</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-5-5" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-5-5" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-5-5" class="name">se valida el response obtenido con el response esperado "5"</span>
+                                            <span id="step-duration-text-0-5-5" class="lead-duration duration">0.054360151290893555</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-5-5" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-5-5">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-5-5" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-5-5" class="card-body step-message">
+[LOG] Se valida el contenido del response
+
+<strong>Actual Content:</strong> {
+    "endpoints": {
+        "auth": "/api/auth",
+        "productos": "/api/productos",
+        "usuarios": "/api/usuarios"
+    },
+    "mensaje": "Bienvenido a la API de Abraham Rivera",
+    "timestamp": "2025-08-11T16:06:19.766493",
+    "version": "1.0"
+}
+
+
+Expected Content 1: "usuarios": "/api/usuarios"
+<strong>PASSED</strong>
+
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-5-6" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-5-6" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-5-6" class="name">se valida los headers del response obtenido con los headers esperados "5"</span>
+                                            <span id="step-duration-text-0-5-6" class="lead-duration duration">0.0</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-5-6" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-5-6">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-5-6" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-5-6" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    
+                    <div class="card">
+                        <div id="scenario-box-0-6"data-bs-toggle="collapse" class="collapsable-control card-body d-flex flex-row justify-content-between collapsed bg-passed scenario-card" data-bs-target="#element-0-6" aria-expanded="false" aria-controls="element-06">
+                            <div>
+                                <span id="scenario-subtitle-text-0-6" class="keyword indention">Scenario</span>
+                                <span id="scenario-name-text-0-6" class="name">CP006-Validar Mensaje</span>
+                                <i id="scenario-row-icon-0-6" class="fa fa-chevron-right fa-fw"></i>
+                            </div>                        
+                            <div>
+                                <span id = "scenario-status-text-0-6" class="lead-duration duration keyword indention">passed</span>
+                            </div>      
+                        </div>
+                        <div id="element-0-6" class=" collapsable-details collapse" aria-expanded="true">
+                            <div class="steps inner-level">
+                                <div data-bs-toggle="collapse" class="steps-box bg-passed collapsed collapsable-control" data-bs-target="#steps-0-6" aria-expanded="false">
+                                    <div class="steps-box">
+                                        <span id="step-subtitle-text-0-6" class="keyword indention">Steps</span>
+                                        <i id="step-row-icon-0-6" class="fa fa-chevron-right fa-fw"></i>
+                                    </div>
+                                </div>
+                                <div id="steps-0-6" class="inner-level collapsable-details collapse" aria-expanded="false">
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-6-1" class="step-name-Given bg-passed step-box">
+                                            <span id="step-keyword-text-0-6-1" class="keyword indention">Given</span>
+                                            <span id="step-name-text-0-6-1" class="name">se extrae los datos del servicio del excel "6"</span>
+                                            <span id="step-duration-text-0-6-1" class="lead-duration duration">0.11766433715820312</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-6-1" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-6-1">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-6-1" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-6-1" class="card-body step-message">Se extrae: 
+Endpoint: http://127.0.0.1:5000</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-6-2" class="step-name-When bg-passed step-box">
+                                            <span id="step-keyword-text-0-6-2" class="keyword indention">When</span>
+                                            <span id="step-name-text-0-6-2" class="name">cuando envio una peticion al servicio "6"</span>
+                                            <span id="step-duration-text-0-6-2" class="lead-duration duration">0.0820002555847168</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-6-2" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-6-2">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-6-2" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-6-2" class="card-body step-message">
+<strong>REQUEST:</strong>
+GET http://127.0.0.1:5000/
+Request Headers: {}
+
+
+<strong>RESPONSE:</strong>
+GET - Code: 200 OK
+Headers: {
+    "Server": "Werkzeug/3.1.3 Python/3.12.3",
+    "Date": "Mon, 11 Aug 2025 21:06:20 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "236",
+    "Access-Control-Allow-Origin": "*",
+    "Connection": "close"
+}
+Elapsed Time: 0:00:00.003948
+{
+    "endpoints": {
+        "auth": "/api/auth",
+        "productos": "/api/productos",
+        "usuarios": "/api/usuarios"
+    },
+    "mensaje": "Bienvenido a la API de Abraham Rivera",
+    "timestamp": "2025-08-11T16:06:20.066427",
+    "version": "1.0"
+}
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-6-3" class="step-name-Then bg-passed step-box">
+                                            <span id="step-keyword-text-0-6-3" class="keyword indention">Then</span>
+                                            <span id="step-name-text-0-6-3" class="name">se valida el status code obtenido con el status code esperado "6"</span>
+                                            <span id="step-duration-text-0-6-3" class="lead-duration duration">0.014477252960205078</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-6-3" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-6-3">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-6-3" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-6-3" class="card-body step-message">[LOG] Se valida el status Code
+Expected Status Code: 200
+Actual Status Code: 200
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-6-4" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-6-4" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-6-4" class="name">se valida la estructura del response obtenido con el response esperado "6"</span>
+                                            <span id="step-duration-text-0-6-4" class="lead-duration duration">0.002011537551879883</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-6-4" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-6-4">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-6-4" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-6-4" class="card-body step-message">-</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-6-5" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-6-5" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-6-5" class="name">se valida el response obtenido con el response esperado "6"</span>
+                                            <span id="step-duration-text-0-6-5" class="lead-duration duration">0.05389595031738281</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-6-5" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-6-5">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-6-5" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-6-5" class="card-body step-message">
+[LOG] Se valida el contenido del response
+
+<strong>Actual Content:</strong> {
+    "endpoints": {
+        "auth": "/api/auth",
+        "productos": "/api/productos",
+        "usuarios": "/api/usuarios"
+    },
+    "mensaje": "Bienvenido a la API de Abraham Rivera",
+    "timestamp": "2025-08-11T16:06:20.066427",
+    "version": "1.0"
+}
+
+
+Expected Content 1: "mensaje": "Bienvenido a la API de Abraham Rivera"
+<strong>PASSED</strong>
+
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-6-6" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-6-6" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-6-6" class="name">se valida los headers del response obtenido con los headers esperados "6"</span>
+                                            <span id="step-duration-text-0-6-6" class="lead-duration duration">0.0</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-6-6" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-6-6">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-6-6" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-6-6" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    
+                    <div class="card">
+                        <div id="scenario-box-0-7"data-bs-toggle="collapse" class="collapsable-control card-body d-flex flex-row justify-content-between collapsed bg-passed scenario-card" data-bs-target="#element-0-7" aria-expanded="false" aria-controls="element-07">
+                            <div>
+                                <span id="scenario-subtitle-text-0-7" class="keyword indention">Scenario</span>
+                                <span id="scenario-name-text-0-7" class="name">CP007-Validar End Point 200</span>
+                                <i id="scenario-row-icon-0-7" class="fa fa-chevron-right fa-fw"></i>
+                            </div>                        
+                            <div>
+                                <span id = "scenario-status-text-0-7" class="lead-duration duration keyword indention">passed</span>
+                            </div>      
+                        </div>
+                        <div id="element-0-7" class=" collapsable-details collapse" aria-expanded="true">
+                            <div class="steps inner-level">
+                                <div data-bs-toggle="collapse" class="steps-box bg-passed collapsed collapsable-control" data-bs-target="#steps-0-7" aria-expanded="false">
+                                    <div class="steps-box">
+                                        <span id="step-subtitle-text-0-7" class="keyword indention">Steps</span>
+                                        <i id="step-row-icon-0-7" class="fa fa-chevron-right fa-fw"></i>
+                                    </div>
+                                </div>
+                                <div id="steps-0-7" class="inner-level collapsable-details collapse" aria-expanded="false">
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-7-1" class="step-name-Given bg-passed step-box">
+                                            <span id="step-keyword-text-0-7-1" class="keyword indention">Given</span>
+                                            <span id="step-name-text-0-7-1" class="name">se extrae los datos del servicio del excel "7"</span>
+                                            <span id="step-duration-text-0-7-1" class="lead-duration duration">0.13042855262756348</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-7-1" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-7-1">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-7-1" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-7-1" class="card-body step-message">Se extrae: 
+Endpoint: https://rickandmortyapi.com/api/character/43</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-7-2" class="step-name-When bg-passed step-box">
+                                            <span id="step-keyword-text-0-7-2" class="keyword indention">When</span>
+                                            <span id="step-name-text-0-7-2" class="name">cuando envio una peticion al servicio "7"</span>
+                                            <span id="step-duration-text-0-7-2" class="lead-duration duration">0.6690058708190918</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-7-2" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-7-2">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-7-2" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-7-2" class="card-body step-message">
+<strong>REQUEST:</strong>
+GET https://rickandmortyapi.com/api/character/43
+Request Headers: {}
+
+
+<strong>RESPONSE:</strong>
+GET - Code: 200 OK
+Headers: {
+    "Access-Control-Allow-Origin": "*",
+    "Age": "16381",
+    "Cache-Control": "max-age=259200",
+    "Cache-Status": "\"Netlify Edge\"; hit",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 11 Aug 2025 21:06:20 GMT",
+    "Etag": "W/\"1ad-lmq4dbN20AYOSYIKXHnJuYnC8Z8\"",
+    "Expires": "Thu, 14 Aug 2025 16:33:20 GMT",
+    "Netlify-Vary": "query",
+    "Server": "Netlify",
+    "Strict-Transport-Security": "max-age=31536000",
+    "X-Nf-Request-Id": "01K2DF98E3T5DP83MQZCBPG9FW",
+    "X-Powered-By": "Express",
+    "Content-Length": "429"
+}
+Elapsed Time: 0:00:00.592387
+{
+    "id": 43,
+    "name": "Big Morty",
+    "status": "Dead",
+    "species": "Human",
+    "type": "",
+    "gender": "Male",
+    "origin": {
+        "name": "unknown",
+        "url": ""
+    },
+    "location": {
+        "name": "Citadel of Ricks",
+        "url": "https://rickandmortyapi.com/api/location/3"
+    },
+    "image": "https://rickandmortyapi.com/api/character/avatar/43.jpeg",
+    "episode": [
+        "https://rickandmortyapi.com/api/episode/28"
+    ],
+    "url": "https://rickandmortyapi.com/api/character/43",
+    "created": "2017-11-05T10:17:04.997Z"
+}
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-7-3" class="step-name-Then bg-passed step-box">
+                                            <span id="step-keyword-text-0-7-3" class="keyword indention">Then</span>
+                                            <span id="step-name-text-0-7-3" class="name">se valida el status code obtenido con el status code esperado "7"</span>
+                                            <span id="step-duration-text-0-7-3" class="lead-duration duration">0.012211322784423828</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-7-3" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-7-3">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-7-3" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-7-3" class="card-body step-message">[LOG] Se valida el status Code
+Expected Status Code: 200
+Actual Status Code: 200
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-7-4" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-7-4" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-7-4" class="name">se valida la estructura del response obtenido con el response esperado "7"</span>
+                                            <span id="step-duration-text-0-7-4" class="lead-duration duration">0.0</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-7-4" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-7-4">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-7-4" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-7-4" class="card-body step-message">-</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-7-5" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-7-5" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-7-5" class="name">se valida el response obtenido con el response esperado "7"</span>
+                                            <span id="step-duration-text-0-7-5" class="lead-duration duration">0.015895366668701172</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-7-5" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-7-5">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-7-5" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-7-5" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-7-6" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-7-6" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-7-6" class="name">se valida los headers del response obtenido con los headers esperados "7"</span>
+                                            <span id="step-duration-text-0-7-6" class="lead-duration duration">0.0009999275207519531</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-7-6" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-7-6">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-7-6" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-7-6" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    
+                    <div class="card">
+                        <div id="scenario-box-0-8"data-bs-toggle="collapse" class="collapsable-control card-body d-flex flex-row justify-content-between collapsed bg-passed scenario-card" data-bs-target="#element-0-8" aria-expanded="false" aria-controls="element-08">
+                            <div>
+                                <span id="scenario-subtitle-text-0-8" class="keyword indention">Scenario</span>
+                                <span id="scenario-name-text-0-8" class="name">CP008-Validar End Point 200</span>
+                                <i id="scenario-row-icon-0-8" class="fa fa-chevron-right fa-fw"></i>
+                            </div>                        
+                            <div>
+                                <span id = "scenario-status-text-0-8" class="lead-duration duration keyword indention">passed</span>
+                            </div>      
+                        </div>
+                        <div id="element-0-8" class=" collapsable-details collapse" aria-expanded="true">
+                            <div class="steps inner-level">
+                                <div data-bs-toggle="collapse" class="steps-box bg-passed collapsed collapsable-control" data-bs-target="#steps-0-8" aria-expanded="false">
+                                    <div class="steps-box">
+                                        <span id="step-subtitle-text-0-8" class="keyword indention">Steps</span>
+                                        <i id="step-row-icon-0-8" class="fa fa-chevron-right fa-fw"></i>
+                                    </div>
+                                </div>
+                                <div id="steps-0-8" class="inner-level collapsable-details collapse" aria-expanded="false">
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-8-1" class="step-name-Given bg-passed step-box">
+                                            <span id="step-keyword-text-0-8-1" class="keyword indention">Given</span>
+                                            <span id="step-name-text-0-8-1" class="name">se extrae los datos del servicio del excel "8"</span>
+                                            <span id="step-duration-text-0-8-1" class="lead-duration duration">0.09392118453979492</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-8-1" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-8-1">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-8-1" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-8-1" class="card-body step-message">Se extrae: 
+Endpoint: https://rickandmortyapi.com/api/character/44</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-8-2" class="step-name-When bg-passed step-box">
+                                            <span id="step-keyword-text-0-8-2" class="keyword indention">When</span>
+                                            <span id="step-name-text-0-8-2" class="name">cuando envio una peticion al servicio "8"</span>
+                                            <span id="step-duration-text-0-8-2" class="lead-duration duration">0.7997078895568848</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-8-2" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-8-2">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-8-2" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-8-2" class="card-body step-message">
+<strong>REQUEST:</strong>
+GET https://rickandmortyapi.com/api/character/44
+Request Headers: {}
+
+
+<strong>RESPONSE:</strong>
+GET - Code: 200 OK
+Headers: {
+    "Access-Control-Allow-Origin": "*",
+    "Age": "1",
+    "Cache-Control": "max-age=259200",
+    "Cache-Status": "\"Netlify Edge\"; fwd=miss",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 11 Aug 2025 21:06:21 GMT",
+    "Etag": "W/\"1b4-X81wAmHPQJujVkfAUf94fr88XZM\"",
+    "Expires": "Thu, 14 Aug 2025 21:06:21 GMT",
+    "Netlify-Vary": "query",
+    "Server": "Netlify",
+    "Strict-Transport-Security": "max-age=31536000",
+    "X-Nf-Request-Id": "01K2DF98YS8PG9V2KWVSTQ9ED7",
+    "X-Powered-By": "Express",
+    "Content-Length": "436"
+}
+Elapsed Time: 0:00:00.737254
+{
+    "id": 44,
+    "name": "Body Guard Morty",
+    "status": "Dead",
+    "species": "Human",
+    "type": "",
+    "gender": "Male",
+    "origin": {
+        "name": "unknown",
+        "url": ""
+    },
+    "location": {
+        "name": "Citadel of Ricks",
+        "url": "https://rickandmortyapi.com/api/location/3"
+    },
+    "image": "https://rickandmortyapi.com/api/character/avatar/44.jpeg",
+    "episode": [
+        "https://rickandmortyapi.com/api/episode/28"
+    ],
+    "url": "https://rickandmortyapi.com/api/character/44",
+    "created": "2017-11-05T10:18:11.062Z"
+}
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-8-3" class="step-name-Then bg-passed step-box">
+                                            <span id="step-keyword-text-0-8-3" class="keyword indention">Then</span>
+                                            <span id="step-name-text-0-8-3" class="name">se valida el status code obtenido con el status code esperado "8"</span>
+                                            <span id="step-duration-text-0-8-3" class="lead-duration duration">0.01372838020324707</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-8-3" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-8-3">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-8-3" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-8-3" class="card-body step-message">[LOG] Se valida el status Code
+Expected Status Code: 200
+Actual Status Code: 200
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-8-4" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-8-4" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-8-4" class="name">se valida la estructura del response obtenido con el response esperado "8"</span>
+                                            <span id="step-duration-text-0-8-4" class="lead-duration duration">0.0</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-8-4" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-8-4">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-8-4" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-8-4" class="card-body step-message">-</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-8-5" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-8-5" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-8-5" class="name">se valida el response obtenido con el response esperado "8"</span>
+                                            <span id="step-duration-text-0-8-5" class="lead-duration duration">0.006355762481689453</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-8-5" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-8-5">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-8-5" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-8-5" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-8-6" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-8-6" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-8-6" class="name">se valida los headers del response obtenido con los headers esperados "8"</span>
+                                            <span id="step-duration-text-0-8-6" class="lead-duration duration">0.0</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-8-6" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-8-6">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-8-6" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-8-6" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    
+                    <div class="card">
+                        <div id="scenario-box-0-9"data-bs-toggle="collapse" class="collapsable-control card-body d-flex flex-row justify-content-between collapsed bg-passed scenario-card" data-bs-target="#element-0-9" aria-expanded="false" aria-controls="element-09">
+                            <div>
+                                <span id="scenario-subtitle-text-0-9" class="keyword indention">Scenario</span>
+                                <span id="scenario-name-text-0-9" class="name">CP009-Validar End Point 200</span>
+                                <i id="scenario-row-icon-0-9" class="fa fa-chevron-right fa-fw"></i>
+                            </div>                        
+                            <div>
+                                <span id = "scenario-status-text-0-9" class="lead-duration duration keyword indention">passed</span>
+                            </div>      
+                        </div>
+                        <div id="element-0-9" class=" collapsable-details collapse" aria-expanded="true">
+                            <div class="steps inner-level">
+                                <div data-bs-toggle="collapse" class="steps-box bg-passed collapsed collapsable-control" data-bs-target="#steps-0-9" aria-expanded="false">
+                                    <div class="steps-box">
+                                        <span id="step-subtitle-text-0-9" class="keyword indention">Steps</span>
+                                        <i id="step-row-icon-0-9" class="fa fa-chevron-right fa-fw"></i>
+                                    </div>
+                                </div>
+                                <div id="steps-0-9" class="inner-level collapsable-details collapse" aria-expanded="false">
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-9-1" class="step-name-Given bg-passed step-box">
+                                            <span id="step-keyword-text-0-9-1" class="keyword indention">Given</span>
+                                            <span id="step-name-text-0-9-1" class="name">se extrae los datos del servicio del excel "9"</span>
+                                            <span id="step-duration-text-0-9-1" class="lead-duration duration">0.11474394798278809</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-9-1" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-9-1">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-9-1" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-9-1" class="card-body step-message">Se extrae: 
+Endpoint: https://rickandmortyapi.com/api/character/45</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-9-2" class="step-name-When bg-passed step-box">
+                                            <span id="step-keyword-text-0-9-2" class="keyword indention">When</span>
+                                            <span id="step-name-text-0-9-2" class="name">cuando envio una peticion al servicio "9"</span>
+                                            <span id="step-duration-text-0-9-2" class="lead-duration duration">1.0154848098754883</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-9-2" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-9-2">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-9-2" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-9-2" class="card-body step-message">
+<strong>REQUEST:</strong>
+GET https://rickandmortyapi.com/api/character/45
+Request Headers: {}
+
+
+<strong>RESPONSE:</strong>
+GET - Code: 200 OK
+Headers: {
+    "Access-Control-Allow-Origin": "*",
+    "Age": "1",
+    "Cache-Control": "max-age=259200",
+    "Cache-Status": "\"Netlify Edge\"; fwd=miss",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 11 Aug 2025 21:06:22 GMT",
+    "Etag": "W/\"1d5-+ammFUlZ+0uuZgULKFJijDmfSH0\"",
+    "Expires": "Thu, 14 Aug 2025 21:06:22 GMT",
+    "Netlify-Vary": "query",
+    "Server": "Netlify",
+    "Strict-Transport-Security": "max-age=31536000",
+    "X-Nf-Request-Id": "01K2DF99X2C8YDNXBDTQ1N3CEE",
+    "X-Powered-By": "Express",
+    "Content-Length": "469"
+}
+Elapsed Time: 0:00:00.959597
+{
+    "id": 45,
+    "name": "Bill",
+    "status": "Alive",
+    "species": "Human",
+    "type": "",
+    "gender": "Male",
+    "origin": {
+        "name": "Earth (C-137)",
+        "url": "https://rickandmortyapi.com/api/location/1"
+    },
+    "location": {
+        "name": "Earth (C-137)",
+        "url": "https://rickandmortyapi.com/api/location/1"
+    },
+    "image": "https://rickandmortyapi.com/api/character/avatar/45.jpeg",
+    "episode": [
+        "https://rickandmortyapi.com/api/episode/3"
+    ],
+    "url": "https://rickandmortyapi.com/api/character/45",
+    "created": "2017-11-05T10:22:27.446Z"
+}
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-9-3" class="step-name-Then bg-passed step-box">
+                                            <span id="step-keyword-text-0-9-3" class="keyword indention">Then</span>
+                                            <span id="step-name-text-0-9-3" class="name">se valida el status code obtenido con el status code esperado "9"</span>
+                                            <span id="step-duration-text-0-9-3" class="lead-duration duration">0.015312671661376953</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-9-3" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-9-3">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-9-3" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-9-3" class="card-body step-message">[LOG] Se valida el status Code
+Expected Status Code: 200
+Actual Status Code: 200
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-9-4" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-9-4" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-9-4" class="name">se valida la estructura del response obtenido con el response esperado "9"</span>
+                                            <span id="step-duration-text-0-9-4" class="lead-duration duration">0.0</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-9-4" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-9-4">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-9-4" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-9-4" class="card-body step-message">-</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-9-5" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-9-5" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-9-5" class="name">se valida el response obtenido con el response esperado "9"</span>
+                                            <span id="step-duration-text-0-9-5" class="lead-duration duration">0.014233589172363281</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-9-5" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-9-5">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-9-5" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-9-5" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-9-6" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-9-6" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-9-6" class="name">se valida los headers del response obtenido con los headers esperados "9"</span>
+                                            <span id="step-duration-text-0-9-6" class="lead-duration duration">0.0</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-9-6" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-9-6">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-9-6" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-9-6" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                    
+                    <div class="card">
+                        <div id="scenario-box-0-10"data-bs-toggle="collapse" class="collapsable-control card-body d-flex flex-row justify-content-between collapsed bg-passed scenario-card" data-bs-target="#element-0-10" aria-expanded="false" aria-controls="element-010">
+                            <div>
+                                <span id="scenario-subtitle-text-0-10" class="keyword indention">Scenario</span>
+                                <span id="scenario-name-text-0-10" class="name">CP0010-Validar End Point 200</span>
+                                <i id="scenario-row-icon-0-10" class="fa fa-chevron-right fa-fw"></i>
+                            </div>                        
+                            <div>
+                                <span id = "scenario-status-text-0-10" class="lead-duration duration keyword indention">passed</span>
+                            </div>      
+                        </div>
+                        <div id="element-0-10" class=" collapsable-details collapse" aria-expanded="true">
+                            <div class="steps inner-level">
+                                <div data-bs-toggle="collapse" class="steps-box bg-passed collapsed collapsable-control" data-bs-target="#steps-0-10" aria-expanded="false">
+                                    <div class="steps-box">
+                                        <span id="step-subtitle-text-0-10" class="keyword indention">Steps</span>
+                                        <i id="step-row-icon-0-10" class="fa fa-chevron-right fa-fw"></i>
+                                    </div>
+                                </div>
+                                <div id="steps-0-10" class="inner-level collapsable-details collapse" aria-expanded="false">
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-10-1" class="step-name-Given bg-passed step-box">
+                                            <span id="step-keyword-text-0-10-1" class="keyword indention">Given</span>
+                                            <span id="step-name-text-0-10-1" class="name">se extrae los datos del servicio del excel "10"</span>
+                                            <span id="step-duration-text-0-10-1" class="lead-duration duration">0.1481616497039795</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-10-1" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-10-1">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-10-1" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-10-1" class="card-body step-message">Se extrae: 
+Endpoint: https://rickandmortyapi.com/api/character/46</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-10-2" class="step-name-When bg-passed step-box">
+                                            <span id="step-keyword-text-0-10-2" class="keyword indention">When</span>
+                                            <span id="step-name-text-0-10-2" class="name">cuando envio una peticion al servicio "10"</span>
+                                            <span id="step-duration-text-0-10-2" class="lead-duration duration">0.6987934112548828</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-10-2" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-10-2">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-10-2" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-10-2" class="card-body step-message">
+<strong>REQUEST:</strong>
+GET https://rickandmortyapi.com/api/character/46
+Request Headers: {}
+
+
+<strong>RESPONSE:</strong>
+GET - Code: 200 OK
+Headers: {
+    "Access-Control-Allow-Origin": "*",
+    "Age": "1",
+    "Cache-Control": "max-age=259200",
+    "Cache-Status": "\"Netlify Edge\"; fwd=miss",
+    "Content-Type": "application/json; charset=utf-8",
+    "Date": "Mon, 11 Aug 2025 21:06:23 GMT",
+    "Etag": "W/\"1bc-gLhg5ax2NG6UsErBXFHj5gY7hZM\"",
+    "Expires": "Thu, 14 Aug 2025 21:06:23 GMT",
+    "Netlify-Vary": "query",
+    "Server": "Netlify",
+    "Strict-Transport-Security": "max-age=31536000",
+    "X-Nf-Request-Id": "01K2DF9B2YCW7B3YX8P6EJ4HSF",
+    "X-Powered-By": "Express",
+    "Content-Length": "444"
+}
+Elapsed Time: 0:00:00.601825
+{
+    "id": 46,
+    "name": "Bill",
+    "status": "unknown",
+    "species": "Animal",
+    "type": "Dog",
+    "gender": "Male",
+    "origin": {
+        "name": "Earth (Replacement Dimension)",
+        "url": "https://rickandmortyapi.com/api/location/20"
+    },
+    "location": {
+        "name": "unknown",
+        "url": ""
+    },
+    "image": "https://rickandmortyapi.com/api/character/avatar/46.jpeg",
+    "episode": [
+        "https://rickandmortyapi.com/api/episode/2"
+    ],
+    "url": "https://rickandmortyapi.com/api/character/46",
+    "created": "2017-11-05T10:24:38.089Z"
+}
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-10-3" class="step-name-Then bg-passed step-box">
+                                            <span id="step-keyword-text-0-10-3" class="keyword indention">Then</span>
+                                            <span id="step-name-text-0-10-3" class="name">se valida el status code obtenido con el status code esperado "10"</span>
+                                            <span id="step-duration-text-0-10-3" class="lead-duration duration">0.01803421974182129</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-10-3" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-10-3">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-10-3" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-10-3" class="card-body step-message">[LOG] Se valida el status Code
+Expected Status Code: 200
+Actual Status Code: 200
+</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-10-4" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-10-4" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-10-4" class="name">se valida la estructura del response obtenido con el response esperado "10"</span>
+                                            <span id="step-duration-text-0-10-4" class="lead-duration duration">0.00859689712524414</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-10-4" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-10-4">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-10-4" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-10-4" class="card-body step-message">-</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-10-5" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-10-5" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-10-5" class="name">se valida el response obtenido con el response esperado "10"</span>
+                                            <span id="step-duration-text-0-10-5" class="lead-duration duration">0.004499197006225586</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-10-5" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-10-5">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-10-5" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-10-5" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    
+                                    <div>
+                                        <div id="step-box-0-10-6" class="step-name-And bg-passed step-box">
+                                            <span id="step-keyword-text-0-10-6" class="keyword indention">And</span>
+                                            <span id="step-name-text-0-10-6" class="name">se valida los headers del response obtenido con los headers esperados "10"</span>
+                                            <span id="step-duration-text-0-10-6" class="lead-duration duration">0.0</span>
+                                        </div>
+                                        <div class="inner-level">
+                                            <div class="docstring indention">
+                                                <div>
+                                                    <a id="step-msg-link-0-10-6" data-bs-toggle="collapse" class="collapsable-control" href="#step-msg-0-10-6">Doc string</a>
+                                                </div>
+                                                <div id="step-msg-0-10-6" class="collapse collapsable-details card bg-light">
+                                                    <pre style="max-width: 1000px; overflow: hidden; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: break-word;" id="step-msg-content-0-10-6" class="card-body step-message">No hay validaciones</pre>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="text-end">
+            <span class="text-muted">Reporte HTML generado por SCB.</span>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+    <script src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+$(document).ready(function(){
+    $('.collapsable-control').on('click', function() {
+        var icon = $(this).find('i');
+        if (icon.hasClass('fa-chevron-right')) {
+            icon.removeClass('fa-chevron-right');
+            icon.addClass('fa-chevron-down');
+        } else {
+            icon.removeClass('fa-chevron-down');
+            icon.addClass('fa-chevron-right');
+        }
+    });
+});
+</script>
+</body>
+</html>
