@@ -3,7 +3,7 @@ name: Functional Tests Pipeline
 on:
   push:
     branches:
-      - framework/1.0.0
+      - main
 
 env:
   TAG_NAME: 'Prueba'
